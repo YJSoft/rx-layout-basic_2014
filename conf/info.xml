@@ -20,7 +20,7 @@
     <title xml:lang="en">Basic 2014</title>
     <description xml:lang="ko">XE Contest 2014 Template A(Basic)를 라이믹스용으로 이식한 레이아웃</description>
     <description xml:lang="en">A Rhymix layout ported from XE Contest 2014 Template A (Basic)</description>
-    <version>0.1.1</version>
+    <version>0.1.2</version>
     <date>2026-07-09</date>
     <author email_address="yjsoft@yjsoft.xyz">
         <name xml:lang="ko">YJSoft</name>
