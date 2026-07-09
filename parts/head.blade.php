@@ -4,9 +4,9 @@
 @php
     Context::addBodyClass($layout_info->colorset ?? '');
 @endphp
-<load target="../basic.layout.css" />
+<load target="../css/basic.layout.css" />
 <load target="../css/icon.css" />
 @if(($layout_info->WEB_FONT ?? 'N') == 'Y')
-<load target="../basic.layout.webfont.css" />
+<load target="../css/basic.layout.webfont.css" />
 @endif
-<load target="../basic.layout.js" type="body" />
+<load target="../js/basic.layout.js" type="body" />
