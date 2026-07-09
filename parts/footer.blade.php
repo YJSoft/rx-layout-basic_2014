@@ -5,7 +5,7 @@
 	<footer class="footer">
 		<div class="f_info">
 			<p class="f_logo">
-				<a href="{{ getUrl('') }}">
+				<a href="{{ !empty($layout_info->FOOTER_LOGO_URL) ? $layout_info->FOOTER_LOGO_URL : getUrl('') }}">
 				@if(!empty($layout_info->FOOTER_LOGO_IMG))
 					<img src="{{ $layout_info->FOOTER_LOGO_IMG }}" alt="{{ ($layout_info->FOOTER_LOGO_TEXT ?? '') ?: Context::getSiteTitle() }}">
 				@elseif(!empty($layout_info->FOOTER_LOGO_TEXT))

@@ -20,7 +20,7 @@
     <title xml:lang="en">Basic 2014</title>
     <description xml:lang="ko">XE Contest 2014 Template A(Basic)를 라이믹스용으로 이식한 레이아웃</description>
     <description xml:lang="en">A Rhymix layout ported from XE Contest 2014 Template A (Basic)</description>
-    <version>0.1.2</version>
+    <version>0.1.3</version>
     <date>2026-07-09</date>
     <author email_address="yjsoft@yjsoft.xyz">
         <name xml:lang="ko">YJSoft</name>
@@ -52,6 +52,10 @@
             <var name="LOGO_TEXT" type="text">
                 <title xml:lang="ko">헤더 로고 문자 (이미지 없을 때 대체)</title>
                 <title xml:lang="en">Header logo text (used when no image is set)</title>
+            </var>
+            <var name="LOGO_URL" type="text">
+                <title xml:lang="ko">헤더 로고 연결 주소 (비우면 사이트 루트)</title>
+                <title xml:lang="en">Header logo link URL (defaults to the site root if empty)</title>
             </var>
             <var name="WEB_FONT" type="select">
                 <title xml:lang="ko">나눔고딕 웹폰트</title>
@@ -107,6 +111,18 @@
                 <options value="color_gray">
                     <title xml:lang="ko">Gray</title>
                     <title xml:lang="en">Gray</title>
+                </options>
+            </var>
+            <var name="COLORSET_DEMO_USE" type="select">
+                <title xml:lang="ko">컬러테마 변경 메뉴 사용 (데모)</title>
+                <title xml:lang="en">Enable color theme switcher menu (demo)</title>
+                <options value="N">
+                    <title xml:lang="ko">사용 안 함</title>
+                    <title xml:lang="en">Do not use</title>
+                </options>
+                <options value="Y">
+                    <title xml:lang="ko">사용 (GNB 마지막에 컬러테마 변경 메뉴 추가, 선택값은 쿠키에 저장)</title>
+                    <title xml:lang="en">Use (adds a color theme menu at the end of the GNB; the choice is stored in a cookie)</title>
                 </options>
             </var>
         </group>
@@ -267,6 +283,10 @@
             <var name="FOOTER_LOGO_TEXT" type="text">
                 <title xml:lang="ko">푸터 로고 문자 (이미지 없을 때 대체)</title>
                 <title xml:lang="en">Footer logo text (used when no image is set)</title>
+            </var>
+            <var name="FOOTER_LOGO_URL" type="text">
+                <title xml:lang="ko">푸터 로고 연결 주소 (비우면 사이트 루트)</title>
+                <title xml:lang="en">Footer logo link URL (defaults to the site root if empty)</title>
             </var>
             <var name="FOOTER_SITE_NAME" type="text">
                 <title xml:lang="ko">푸터 사이트명 문구</title>

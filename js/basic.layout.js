@@ -68,6 +68,45 @@
             return false;
         });
 
+        // Colorset switcher (demo)
+        var colorsetSwitcher = function() {
+            var $colorsetLinks = $('.colorset_demo .colorset_list a');
+            if (!$colorsetLinks.length) {
+                return;
+            }
+            var COOKIE_NAME = 'rx_layout_colorset';
+            var COOKIE_EXPIRE_DAYS = 365;
+
+            $colorsetLinks.click(function(){
+                var color = $(this).data('colorset') || '';
+                var $body = $('body');
+
+                // Rhymix mixes other classes into <body> (login state, mobile, etc.),
+                // so only strip a previously applied color_* theme class instead of clearing everything.
+                $body.removeClass(function(index, className){
+                    var matched = className.match(/(^|\s)color_\S+/g);
+                    return matched ? matched.join(' ') : '';
+                });
+                if (color) {
+                    $body.addClass(color);
+                }
+
+                if (window.Cookies) {
+                    Cookies.set(COOKIE_NAME, color, { expires: COOKIE_EXPIRE_DAYS, path: '/' });
+                } else {
+                    var expireDate = new Date();
+                    expireDate.setTime(expireDate.getTime() + (COOKIE_EXPIRE_DAYS * 24 * 60 * 60 * 1000));
+                    document.cookie = COOKIE_NAME + '=' + encodeURIComponent(color) + ';expires=' + expireDate.toUTCString() + ';path=/';
+                }
+
+                $colorsetLinks.parent('li').removeClass('active');
+                $(this).parent('li').addClass('active');
+
+                return false;
+            });
+        };
+        colorsetSwitcher();
+
         // Scroll to top
         var scrollToTop = function() {
             var link = $('.btn_top');

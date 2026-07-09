@@ -14,7 +14,7 @@
 	<div class="header_wrap">
 		<header class="header">
 			<h1>
-				<a href="{{ getUrl('') }}" id="siteTitle">
+				<a href="{{ !empty($layout_info->LOGO_URL) ? $layout_info->LOGO_URL : getUrl('') }}" id="siteTitle">
 					@if(!empty($layout_info->LOGO_IMG))
 					<img src="{{ $layout_info->LOGO_IMG }}" alt="{{ ($layout_info->LOGO_TEXT ?? '') ?: Context::getSiteTitle() }}">
 					@elseif(!empty($layout_info->LOGO_TEXT))
@@ -101,6 +101,31 @@
 						@endif
 					</li>
 				@endforeach
+				@if(($layout_info->COLORSET_DEMO_USE ?? 'N') == 'Y')
+					<li class="colorset_demo">
+						<a href="#">{{ $lang->colorset_demo ?? '컬러테마' }}</a>
+						<ul class="depth2 colorset_list">
+						@php
+							$_colorset_current = $layout_info->colorset ?? '';
+							$_colorset_choices = [
+								'' => 'Royal Classic',
+								'color_grape_fruit' => 'Grape Fruit',
+								'color_hot_pink' => 'Hot Pink',
+								'color_orchid' => 'Orchid',
+								'color_blue_jeans' => 'Blue Jeans',
+								'color_mint' => 'Mint',
+								'color_sunflower' => 'Sunflower',
+								'color_bitter_sweet' => 'Bitter Sweet',
+								'color_java_coffee' => 'Java Coffee',
+								'color_gray' => 'Gray',
+							];
+						@endphp
+						@foreach($_colorset_choices as $_colorset_value => $_colorset_label)
+							<li class="{{ $_colorset_current === $_colorset_value ? 'active' : '' }}"><a href="#" data-colorset="{{ $_colorset_value }}">{{ $_colorset_label }}</a></li>
+						@endforeach
+						</ul>
+					</li>
+				@endif
 				</ul>
 			</nav>
 			<!-- /GNB -->

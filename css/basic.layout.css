@@ -287,3 +287,17 @@ a:hover,a:active,a:focus{text-decoration:none}
 .color_gray .header_wrap,
 .color_gray .header .search>input[type="submit"]:hover,
 .color_gray .btn_top:hover{background-color:#424242}
+
+/* Colorset switcher (demo) */
+.gnb .colorset_demo .colorset_list a{position:relative;padding-left:38px}
+.gnb .colorset_demo .colorset_list a::before{content:'';position:absolute;left:16px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background-color:#3f51b5}
+.gnb .colorset_demo .colorset_list li.active>a{font-weight:bold}
+.gnb .colorset_demo .colorset_list a[data-colorset="color_grape_fruit"]::before{background-color:#ed5565}
+.gnb .colorset_demo .colorset_list a[data-colorset="color_hot_pink"]::before{background-color:#ff4081}
+.gnb .colorset_demo .colorset_list a[data-colorset="color_orchid"]::before{background-color:#ab47bc}
+.gnb .colorset_demo .colorset_list a[data-colorset="color_blue_jeans"]::before{background-color:#455ede}
+.gnb .colorset_demo .colorset_list a[data-colorset="color_mint"]::before{background-color:#00bfa5}
+.gnb .colorset_demo .colorset_list a[data-colorset="color_sunflower"]::before{background-color:#f9a825}
+.gnb .colorset_demo .colorset_list a[data-colorset="color_bitter_sweet"]::before{background-color:#ff684d}
+.gnb .colorset_demo .colorset_list a[data-colorset="color_java_coffee"]::before{background-color:#795548}
+.gnb .colorset_demo .colorset_list a[data-colorset="color_gray"]::before{background-color:#424242}

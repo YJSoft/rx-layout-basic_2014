@@ -68,6 +68,7 @@ https://yjsoft.github.io/XEcontest2014-templateA-Basic/basic/basic.main.html
 | 옵션 | 설명 |
 | --- | --- |
 | `LOGO_IMG` / `LOGO_TEXT` | 헤더 로고. 이미지 → 문자 → 사이트 이름 순으로 폴백 |
+| `LOGO_URL` | 헤더 로고(`#siteTitle`) 연결 주소. 비우면 사이트 루트(`getUrl('')`) |
 | `COLUMN_TYPE` | `FULL`(1단) / `LEFT`(2단, 좌측 LNB) / `RIGHT`(2단, 우측 LNB) |
 | `PAGE_TYPE` | `MAIN`(비주얼 슬라이더) / `SUB`(빵조각). 페이지별로 수동 지정 — 자동 감지는 하지 않음 |
 | `VISUAL_IMAGE_1~4` / `VISUAL_TITLE_1~4` / `VISUAL_DESC_1~4` | `PAGE_TYPE=MAIN`일 때 슬라이더 4장의 이미지/제목/설명. 비워두면 데모 기본 이미지·문구로 폴백 |
@@ -76,8 +77,10 @@ https://yjsoft.github.io/XEcontest2014-templateA-Basic/basic/basic.main.html
 | `LOGIN_MODAL_LOGO_IMG` | 로그인 모달 상단 로고(비우면 기본 XE 로고) |
 | `LNB_TOP_IMAGE_USE` / `LNB_TOP_IMAGE` | `COLUMN_TYPE=LEFT/RIGHT`일 때 LNB 상단 썸네일 이미지 |
 | `WEB_FONT` | `Y`면 구글 웹폰트(나눔고딕 얼리액세스 CDN) 적용 |
-| `colorset` | 10종 컬러 테마(기본 Royal Classic 포함) |
+| `colorset` | 10종 컬러 테마(기본 Royal Classic 포함). 관리자가 지정하는 기본값 |
+| `COLORSET_DEMO_USE` | `Y`면 GNB 마지막에 컬러테마 변경 메뉴 추가. 방문자가 고른 테마는 `rx_layout_colorset` 쿠키(1년)에 저장되어 페이지 이동 후에도 유지되며, `colorset` 관리자 기본값보다 우선 적용됨. 전환 시 `body`에 이미 붙어 있는 다른 클래스는 건드리지 않고 `color_*` 클래스만 교체 |
 | `FOOTER_LOGO_IMG` / `FOOTER_LOGO_TEXT` | 푸터 로고. 헤더와 동일하게 이미지 → 문자 → 사이트 이름 순 폴백 |
+| `FOOTER_LOGO_URL` | 푸터 로고(`.f_logo`) 연결 주소. 비우면 사이트 루트(`getUrl('')`) |
 | `FOOTER_SITE_NAME` / `FOOTER_SITE_URL` | 푸터의 사이트명 문구 및 연결 링크 |
 | `SNS_FACEBOOK_URL` / `SNS_TWITTER_URL` / `SNS_LINKEDIN_URL` / `SNS_GITHUB_URL` / `SNS_RSS_URL` / `SNS_YOUTUBE_URL` | 푸터 SNS 아이콘 6종. 각각 링크를 비우면 해당 아이콘 자체가 숨겨짐 |
 | `FOOTER_COPYRIGHT` | 푸터 최하단 저작권 문구(HTML 허용, 링크 삽입 가능) |
